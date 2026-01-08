@@ -1,0 +1,60 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>InfoVis Example 5: Visual Memory</title>
+
+  <script src="./two.min.js"></script>
+  <script src="./app.js" defer></script>
+  <script src="./framework.js" defer></script>
+</head>
+
+<body>
+<div style="margin: 1em 0;"><a href="../index.html" style="color:#1976d2; font-size:1em;">&#8592; Back to Main Index</a></div>
+<h1>InfoVis Example 5: Visual Memory</h1>
+
+<style>
+.slidecontainer {
+  width: 220px;
+  margin: 0 auto 20px auto;
+  position: absolute;
+  left: 0; right: 0;
+  top: 80px;
+  z-index: 10;
+  text-align: center;
+}
+
+/* The slider itself */
+.slider {
+/* -webkit-appearance: none;  /* Override default CSS styles 
+  appearance: none; */
+  width: 200px; /* Full-width */
+  height: 30px; /* Specified height */
+  background: #d3d3d3; /* Grey background */
+  outline: none; /* Remove outline */
+  opacity: 0.7; /* Set transparency (for mouse-over effects on hover) */
+  -webkit-transition: .2s; /* 0.2 seconds transition on hover */
+  transition: opacity .2s;
+}
+
+/* Mouse-over effects */
+.slider:hover {
+  opacity: 1; /* Fully shown on mouse-over */
+}
+</style>
+
+    
+<div id="main">
+  <div style="text-align:center; margin-top:5px; margin-bottom: 10px;">
+    <span id="visTitle" style="font-size: 1.6em; font-family: monospace; font-weight: bold;">Visual Memory Demonstrator</span>
+  </div>
+  <p style="text-align:center; margin-top:-10px;">
+    Which dots are moving, disappearing or changing color? Use the slider to test your visual memory.
+  </p>
+  <div class="slidecontainer" style="top: 200px;">
+    <input type="range" min="0" max="60" value="10" class="slider" id="myRange">
+    <span id="output" style="font-weight:bold;color:black">10 ms </span>
+  </div>
+</div>
+</body>
+</html>
